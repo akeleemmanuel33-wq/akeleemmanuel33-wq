@@ -1,3 +1,14 @@
+<div align="center">
+  
+# 👋 Hi there, I'm Emmanuel Ohimai! 
+  
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&pause=1000&color=2E9EF7&center=true&vCenter=true&width=600&lines=Full+Stack+Developer+%F0%9F%92%BB;UI%2FUX+Enthusiast+%F0%9F%8E%A8;Open+Source+Contributor+%F0%9F%8C%9F;Always+Learning+New+Things+%F0%9F%9A%80" alt="Typing SVG" />
+
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="700">
+
+</div>
+
+---
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/sparkageshots25) [![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white)](https://tiktok.com/@officialhemaney) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/dcboy_cfd) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@@EmmanuelOhimai) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:akeleemmanuel33@gmail.com) 
